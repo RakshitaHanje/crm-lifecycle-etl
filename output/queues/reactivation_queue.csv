@@ -1,0 +1,32 @@
+lead_id,first_name,last_name,email,phone,company,lead_status,lead_score,lifecycle_stage,priority,routing_reason
+L0073,Nina,Roy,nina.roy@summit-finance-49.example.com,(573) 555-2865,Summit Finance 49,converted,15,Win-back,Medium,Customer contract has expired
+L0187,Dev,Mehta,dev.mehta@orbit-foods-9.example.com,12345,Orbit Foods 9,converted,9,Win-back,Medium,Customer contract has expired
+L0097,Liam,Müller,liam.muller@orbit-logistics-34.example.com,,Orbit Logistics 34,disqualified,3,Reactivation,Medium,Lead or opportunity was previously lost
+L0134,Hana,Patel,hana.patel@bright-works-57.example.com,,Bright Works 57,lost,3,Reactivation,Medium,Lead or opportunity was previously lost
+L0130,Zara,Patel,zara.patel@bright-mobility-76.example.com,+91 9828082355,Bright Mobility 76,converted,2,Win-back,Medium,Customer contract has expired
+L0144,Aarav,Silva,aarav.silva@apex-retail-53.example.com,(604) 555-5094,Apex Retail 53,converted,2,Win-back,Medium,Customer contract has expired
+L0203,Noah,Brown,noah.brown@bright-foods-38.example.com,,Bright Foods 38,converted,2,Win-back,Medium,Customer contract has expired
+L0025,Zara,Walker,zara.walker@zen-labs-30.example.com,,Zen Labs 30,lost,0,Reactivation,Medium,Lead or opportunity was previously lost
+L0029,Priya,Costa,priya.costa@north-labs-6.example.com,+91 9850851122,North Labs 6,converted,0,Win-back,Medium,Customer contract has expired
+L0034,Sofia,Iyer,sofia.iyer@zen-works-68.example.com,+91 9816095815,Zen Works 68,disqualified,0,Reactivation,Medium,Lead or opportunity was previously lost
+L0039,Priya,Das,priya.das@summit-studio-31.example.com,12345,Summit Studio 31,converted,0,Win-back,Medium,Customer contract has expired
+L0061,Emma,Singh,emma.singh@cedar-works-49.example.com,(899) 555-9835,Cedar Works 49,lost,0,Reactivation,Medium,Lead or opportunity was previously lost
+L0065,Noah,Brown,noah.brown@apex-retail-49.example.com,,Apex Retail 49,converted,0,Win-back,Medium,Customer contract has expired
+L0072,Hana,Fox,hana.fox@summit-works-14.example.com,,Summit Works 14,lost,0,Reactivation,Medium,Lead or opportunity was previously lost
+L0087,Sofia,Roy,sofia.roy@north-retail-95.example.com,(245) 555-1201,North Retail 95,disqualified,0,Reactivation,Medium,Lead or opportunity was previously lost
+L0099,Priya,Mehta,priya.mehta@north-logistics-51.example.com,+91 9883774469,North Logistics 51,disqualified,0,Reactivation,Medium,Lead or opportunity was previously lost
+L0100,Lucas,Smith,lucas.smith@pioneer-foods-24.example.com,12345,Pioneer Foods 24,converted,0,Win-back,Medium,Customer contract has expired
+L0110,Maya,Garcia,maya.garcia@blue-logistics-89.example.com,+91 9865938669,Blue Logistics 89,lost,0,Reactivation,Medium,Lead or opportunity was previously lost
+L0111,Hana,Brown,hana.brown@nova-studio-26.example.com,+91 9864996550,Nova Studio 26,converted,0,Win-back,Medium,Customer contract has expired
+L0116,Kabir,Müller,kabir.muller@pioneer-mobility-77.example.com,+91 9898203489,Pioneer Mobility 77,converted,0,Win-back,Medium,Customer contract has expired
+L0129,Arjun,Rossi,arjun.rossi@cedar-retail-67.example.com,12345,Cedar Retail 67,converted,0,Win-back,Medium,Customer contract has expired
+L0151,Dev,Nguyen,dev.nguyen@pioneer-studio-54.example.com,12345,Pioneer Studio 54,disqualified,0,Reactivation,Medium,Lead or opportunity was previously lost
+L0165,Arjun,Fox,arjun.fox@bright-foods-71.example.com,,Bright Foods 71,converted,0,Win-back,Medium,Customer contract has expired
+L0183,Emma,Fox,emma.fox@nova-finance-35.example.com,12345,Nova Finance 35,lost,0,Reactivation,Medium,Lead or opportunity was previously lost
+L0196,Maya,Kapoor,maya.kapoor@apex-logistics-15.example.com,,Apex Logistics 15,converted,0,Win-back,Medium,Customer contract has expired
+L0199,Isha,Fox,isha.fox@bright-studio-37.example.com,(925) 555-3514,Bright Studio 37,disqualified,0,Reactivation,Medium,Lead or opportunity was previously lost
+L0200,Noah,Das,noah.das@apex-labs-1.example.com,12345,Apex Labs 1,converted,0,Win-back,Medium,Customer contract has expired
+L0201,Liam,Kapoor,liam.kapoor@cedar-retail-63.example.com,+91 9890956358,Cedar Retail 63,disqualified,0,Reactivation,Medium,Lead or opportunity was previously lost
+L0215,Dev,Garcia,dev.garcia@zen-finance-35.example.com,12345,Zen Finance 35,disqualified,0,Reactivation,Medium,Lead or opportunity was previously lost
+L0216,Nina,Brown,nina.brown@orbit-systems-82.example.com,+91 9892466364,Orbit Systems 82,disqualified,0,Reactivation,Medium,Lead or opportunity was previously lost
+L0221,Noah,Rossi,noah.rossi@bright-mobility-42.example.com,,Bright Mobility 42,lost,0,Reactivation,Medium,Lead or opportunity was previously lost

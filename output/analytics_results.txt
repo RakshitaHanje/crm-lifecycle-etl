@@ -1,0 +1,71 @@
+
+=================================================================
+1. Lead count by lifecycle stage
+=================================================================
+               lifecycle_stage  total_leads
+                  Lead Nurture          117
+    Sales Qualified Lead (SQL)           26
+                   Opportunity           23
+             Existing Customer           16
+                  Reactivation           16
+           Customer Onboarding           15
+                      Win-back           15
+                       Renewal            9
+            Support Escalation            7
+Marketing Qualified Lead (MQL)            3
+                  Disqualified            2
+
+=================================================================
+2. Team workload by priority
+=================================================================
+     assigned_team priority  total_leads
+Account Management   Medium           16
+      Inside Sales     High           26
+ Marketing Nurture   Medium            3
+ Marketing Nurture      Low          119
+        Onboarding     High           15
+      Reactivation   Medium           31
+          Renewals     High            9
+             Sales     High           23
+           Service     High            7
+
+=================================================================
+3. Customer lifetime value for customers
+=================================================================
+lead_id  lifetime_value
+  L0019        120000.0
+  L0021         60000.0
+  L0031         60000.0
+  L0139         60000.0
+  L0175         60000.0
+  L0093         12000.0
+  L0121         12000.0
+  L0138         12000.0
+  L0212         12000.0
+  L0066          5000.0
+  L0123          5000.0
+  L0174          5000.0
+
+=================================================================
+4. Lead sources with the best SQL-or-better conversion share.
+=================================================================
+     source  total_leads  sql_or_better_leads  conversion_percentage
+Paid Search           34                   19                  55.88
+   Referral           34                   17                  50.00
+ Trade Show           34                   16                  47.06
+    Webinar           34                   15                  44.12
+    Website           45                   19                  42.22
+   Outbound           32                   12                  37.50
+    Partner           36                   13                  36.11
+
+=================================================================
+5. Customers with high-severity open support tickets,
+=================================================================
+lead_id first_name last_name              company  high_severity_ticket_count  lifetime_value
+  L0118       Isha    Kapoor   Pioneer Finance 91                           1        120000.0
+  L0139       Emma     Singh        Apex Foods 36                           1         60000.0
+  L0175       Nina     Mehta       Summit Labs 79                           1         60000.0
+  L0228       Hana      Khan       Apex Health 48                           1         24000.0
+  L0133      Rohan     Brown      Cedar Studio 72                           1         12000.0
+  L0037      Kabir       Roy Pioneer Logistics 58                           1          5000.0
+  L0123        Dev     Patel     North Finance 65                           1          5000.0

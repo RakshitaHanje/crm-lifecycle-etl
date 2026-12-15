@@ -1,0 +1,24 @@
+lead_id,first_name,last_name,email,phone,company,lead_status,lead_score,lifecycle_stage,priority,routing_reason
+L0063,Olivia,Roy,olivia.roy@bright-foods-72.example.com,,Bright Foods 72,qualified,64,Opportunity,High,Lead has an open sales opportunity
+L0158,Omar,Walker,omar.walker@zen-studio-12.example.com,+91 9836692577,Zen Studio 12,qualified,55,Opportunity,High,Lead has an open sales opportunity
+L0016,Ethan,Müller,ethan.muller@north-studio-98.example.com,,North Studio 98,qualified,53,Opportunity,High,Lead has an open sales opportunity
+L0018,Dev,Costa,dev.costa@nova-mobility-80.example.com,(957) 555-2625,Nova Mobility 80,qualified,47,Opportunity,High,Lead has an open sales opportunity
+L0033,Isha,Rossi,isha.rossi@nova-finance-45.example.com,+91 9834347841,Nova Finance 45,qualified,47,Opportunity,High,Lead has an open sales opportunity
+L0142,Nina,Silva,nina.silva@blue-logistics-99.example.com,+91 9880327779,Blue Logistics 99,qualified,47,Opportunity,High,Lead has an open sales opportunity
+L0040,Kabir,Singh,kabir.singh@blue-foods-7.example.com,12345,Blue Foods 7,qualified,46,Opportunity,High,Lead has an open sales opportunity
+L0124,Chloe,Brown,chloe.brown@cedar-studio-19.example.com,(426) 555-5140,Cedar Studio 19,qualified,46,Opportunity,High,Lead has an open sales opportunity
+L0172,Rohan,Nguyen,rohan.nguyen@zen-health-97.example.com,,Zen Health 97,qualified,46,Opportunity,High,Lead has an open sales opportunity
+L0122,Olivia,Silva,olivia.silva@blue-health-27.example.com,12345,Blue Health 27,qualified,44,Opportunity,High,Lead has an open sales opportunity
+L0147,Sofia,Rossi,sofia.rossi@orbit-systems-26.example.com,+91 9816991067,Orbit Systems 26,qualified,44,Opportunity,High,Lead has an open sales opportunity
+L0081,Omar,Iyer,omar.iyer@apex-studio-74.example.com,+91 9885986307,Apex Studio 74,qualified,39,Opportunity,High,Lead has an open sales opportunity
+L0098,Zara,Nguyen,zara.nguyen@orbit-health-5.example.com,+91 9812694823,Orbit Health 5,qualified,39,Opportunity,High,Lead has an open sales opportunity
+L0197,Liam,Brown,liam.brown@orbit-health-11.example.com,+91 9833999716,Orbit Health 11,qualified,39,Opportunity,High,Lead has an open sales opportunity
+L0223,Hana,Das,hana.das@summit-finance-75.example.com,(210) 555-8682,Summit Finance 75,qualified,35,Opportunity,High,Lead has an open sales opportunity
+L0083,Sofia,Roy,sofia.roy@cedar-finance-55.example.com,+91 9828767690,Cedar Finance 55,qualified,32,Opportunity,High,Lead has an open sales opportunity
+L0226,Isha,Kapoor,isha.kapoor@nova-mobility-85.example.com,(797) 555-1067,Nova Mobility 85,qualified,32,Opportunity,High,Lead has an open sales opportunity
+L0233,Rohan,Patel,rohan.patel@apex-logistics-14.example.com,+91 9865792417,Apex Logistics 14,qualified,32,Opportunity,High,Lead has an open sales opportunity
+L0222,Noah,Smith,noah.smith@apex-labs-73.example.com,12345,Apex Labs 73,qualified,31,Opportunity,High,Lead has an open sales opportunity
+L0217,Aarav,Mehta,aarav.mehta@nova-works-63.example.com,(632) 555-1606,Nova Works 63,qualified,27,Opportunity,High,Lead has an open sales opportunity
+L0036,Noah,Mehta,noah.mehta@north-labs-33.example.com,+91 9833286644,North Labs 33,qualified,11,Opportunity,High,Lead has an open sales opportunity
+L0104,Dev,Sharma,dev.sharma@bright-retail-26.example.com,+91 9843486016,Bright Retail 26,qualified,11,Opportunity,High,Lead has an open sales opportunity
+L0239,Dev,Patel,dev.patel@pioneer-systems-54.example.com,,Pioneer Systems 54,qualified,3,Opportunity,High,Lead has an open sales opportunity

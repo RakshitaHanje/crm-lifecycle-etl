@@ -1,0 +1,250 @@
+lead_id,lead_score,lifecycle_stage,assigned_team,priority,routing_reason
+L0001,1,Customer Onboarding,Onboarding,High,Customer placed an order within the last 30 days
+L0002,0,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0003,13,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0004,0,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0005,0,Existing Customer,Account Management,Medium,Lead has at least one order
+L0006,0,Existing Customer,Account Management,Medium,Lead has at least one order
+L0007,0,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0008,1,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0009,54,Sales Qualified Lead (SQL),Inside Sales,High,Lead is qualified or has a score of at least 60
+L0010,1,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0011,0,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0012,19,Sales Qualified Lead (SQL),Inside Sales,High,Lead is qualified or has a score of at least 60
+L0013,1,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0014,0,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0015,2,Customer Onboarding,Onboarding,High,Customer placed an order within the last 30 days
+L0016,53,Opportunity,Sales,High,Lead has an open sales opportunity
+L0017,0,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0018,47,Opportunity,Sales,High,Lead has an open sales opportunity
+L0019,0,Renewal,Renewals,High,Customer contract ends within 90 days
+L0020,2,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0021,0,Renewal,Renewals,High,Customer contract ends within 90 days
+L0022,0,Existing Customer,Account Management,Medium,Lead has at least one order
+L0023,5,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0024,0,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0025,0,Reactivation,Reactivation,Medium,Lead or opportunity was previously lost
+L0026,22,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0027,3,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0028,0,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0029,0,Win-back,Reactivation,Medium,Customer contract has expired
+L0030,2,Customer Onboarding,Onboarding,High,Customer placed an order within the last 30 days
+L0031,17,Renewal,Renewals,High,Customer contract ends within 90 days
+L0032,3,Existing Customer,Account Management,Medium,Lead has at least one order
+L0033,47,Opportunity,Sales,High,Lead has an open sales opportunity
+L0034,0,Reactivation,Reactivation,Medium,Lead or opportunity was previously lost
+L0035,28,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0036,11,Opportunity,Sales,High,Lead has an open sales opportunity
+L0037,0,Support Escalation,Service,High,High-severity support ticket is not closed
+L0038,0,Customer Onboarding,Onboarding,High,Customer placed an order within the last 30 days
+L0039,0,Win-back,Reactivation,Medium,Customer contract has expired
+L0040,46,Opportunity,Sales,High,Lead has an open sales opportunity
+L0041,0,Existing Customer,Account Management,Medium,Lead has at least one order
+L0042,0,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0043,0,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0044,16,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0045,0,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0046,1,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0047,1,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0048,27,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0049,0,Customer Onboarding,Onboarding,High,Customer placed an order within the last 30 days
+L0050,24,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0051,35,Marketing Qualified Lead (MQL),Marketing Nurture,Medium,Lead score is between 30 and 59
+L0052,1,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0053,5,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0054,0,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0055,0,Customer Onboarding,Onboarding,High,Customer placed an order within the last 30 days
+L0056,0,Customer Onboarding,Onboarding,High,Customer placed an order within the last 30 days
+L0057,1,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0058,0,Existing Customer,Account Management,Medium,Lead has at least one order
+L0059,3,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0060,35,Marketing Qualified Lead (MQL),Marketing Nurture,Medium,Lead score is between 30 and 59
+L0061,0,Reactivation,Reactivation,Medium,Lead or opportunity was previously lost
+L0062,0,Customer Onboarding,Onboarding,High,Customer placed an order within the last 30 days
+L0063,64,Opportunity,Sales,High,Lead has an open sales opportunity
+L0064,3,Existing Customer,Account Management,Medium,Lead has at least one order
+L0065,0,Win-back,Reactivation,Medium,Customer contract has expired
+L0066,1,Renewal,Renewals,High,Customer contract ends within 90 days
+L0067,0,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0068,4,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0069,7,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0070,14,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0071,2,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0072,0,Reactivation,Reactivation,Medium,Lead or opportunity was previously lost
+L0073,15,Win-back,Reactivation,Medium,Customer contract has expired
+L0074,15,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0075,0,Customer Onboarding,Onboarding,High,Customer placed an order within the last 30 days
+L0076,24,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0077,0,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0078,55,Sales Qualified Lead (SQL),Inside Sales,High,Lead is qualified or has a score of at least 60
+L0079,18,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0080,2,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0081,39,Opportunity,Sales,High,Lead has an open sales opportunity
+L0082,15,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0083,32,Opportunity,Sales,High,Lead has an open sales opportunity
+L0084,3,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0085,15,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0086,0,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0087,0,Reactivation,Reactivation,Medium,Lead or opportunity was previously lost
+L0088,39,Sales Qualified Lead (SQL),Inside Sales,High,Lead is qualified or has a score of at least 60
+L0089,3,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0090,1,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0091,0,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0092,0,Customer Onboarding,Onboarding,High,Customer placed an order within the last 30 days
+L0093,8,Renewal,Renewals,High,Customer contract ends within 90 days
+L0094,36,Sales Qualified Lead (SQL),Inside Sales,High,Lead is qualified or has a score of at least 60
+L0095,2,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0096,17,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0097,3,Reactivation,Reactivation,Medium,Lead or opportunity was previously lost
+L0098,39,Opportunity,Sales,High,Lead has an open sales opportunity
+L0099,0,Reactivation,Reactivation,Medium,Lead or opportunity was previously lost
+L0100,0,Win-back,Reactivation,Medium,Customer contract has expired
+L0101,0,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0102,0,Existing Customer,Account Management,Medium,Lead has at least one order
+L0103,16,Existing Customer,Account Management,Medium,Lead has at least one order
+L0104,11,Opportunity,Sales,High,Lead has an open sales opportunity
+L0105,16,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0106,10,Customer Onboarding,Onboarding,High,Customer placed an order within the last 30 days
+L0107,2,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0108,55,Sales Qualified Lead (SQL),Inside Sales,High,Lead is qualified or has a score of at least 60
+L0109,48,Sales Qualified Lead (SQL),Inside Sales,High,Lead is qualified or has a score of at least 60
+L0110,0,Reactivation,Reactivation,Medium,Lead or opportunity was previously lost
+L0111,0,Win-back,Reactivation,Medium,Customer contract has expired
+L0112,24,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0113,17,Sales Qualified Lead (SQL),Inside Sales,High,Lead is qualified or has a score of at least 60
+L0114,2,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0115,0,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0116,0,Win-back,Reactivation,Medium,Customer contract has expired
+L0117,25,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0118,0,Support Escalation,Service,High,High-severity support ticket is not closed
+L0119,1,Customer Onboarding,Onboarding,High,Customer placed an order within the last 30 days
+L0120,2,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0121,0,Renewal,Renewals,High,Customer contract ends within 90 days
+L0122,44,Opportunity,Sales,High,Lead has an open sales opportunity
+L0123,0,Support Escalation,Service,High,High-severity support ticket is not closed
+L0124,46,Opportunity,Sales,High,Lead has an open sales opportunity
+L0125,2,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0126,15,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0127,0,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0128,0,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0129,0,Win-back,Reactivation,Medium,Customer contract has expired
+L0130,2,Win-back,Reactivation,Medium,Customer contract has expired
+L0131,15,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0132,0,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0133,4,Support Escalation,Service,High,High-severity support ticket is not closed
+L0134,3,Reactivation,Reactivation,Medium,Lead or opportunity was previously lost
+L0135,0,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0136,62,Sales Qualified Lead (SQL),Inside Sales,High,Lead is qualified or has a score of at least 60
+L0137,0,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0138,0,Renewal,Renewals,High,Customer contract ends within 90 days
+L0139,0,Support Escalation,Service,High,High-severity support ticket is not closed
+L0140,1,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0141,34,Sales Qualified Lead (SQL),Inside Sales,High,Lead is qualified or has a score of at least 60
+L0142,47,Opportunity,Sales,High,Lead has an open sales opportunity
+L0143,11,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0144,2,Win-back,Reactivation,Medium,Customer contract has expired
+L0145,47,Sales Qualified Lead (SQL),Inside Sales,High,Lead is qualified or has a score of at least 60
+L0146,0,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0147,44,Opportunity,Sales,High,Lead has an open sales opportunity
+L0148,15,Existing Customer,Account Management,Medium,Lead has at least one order
+L0149,0,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0150,17,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0151,0,Reactivation,Reactivation,Medium,Lead or opportunity was previously lost
+L0152,8,Customer Onboarding,Onboarding,High,Customer placed an order within the last 30 days
+L0153,48,Sales Qualified Lead (SQL),Inside Sales,High,Lead is qualified or has a score of at least 60
+L0154,45,Sales Qualified Lead (SQL),Inside Sales,High,Lead is qualified or has a score of at least 60
+L0155,0,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0156,2,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0157,25,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0158,55,Opportunity,Sales,High,Lead has an open sales opportunity
+L0159,0,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0160,0,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0161,0,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0162,0,Customer Onboarding,Onboarding,High,Customer placed an order within the last 30 days
+L0163,2,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0164,0,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0165,0,Win-back,Reactivation,Medium,Customer contract has expired
+L0166,2,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0167,0,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0168,0,Existing Customer,Account Management,Medium,Lead has at least one order
+L0169,2,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0170,0,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0171,0,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0172,46,Opportunity,Sales,High,Lead has an open sales opportunity
+L0173,35,Sales Qualified Lead (SQL),Inside Sales,High,Lead is qualified or has a score of at least 60
+L0174,15,Renewal,Renewals,High,Customer contract ends within 90 days
+L0175,0,Support Escalation,Service,High,High-severity support ticket is not closed
+L0176,3,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0177,2,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0178,45,Sales Qualified Lead (SQL),Inside Sales,High,Lead is qualified or has a score of at least 60
+L0179,42,Sales Qualified Lead (SQL),Inside Sales,High,Lead is qualified or has a score of at least 60
+L0180,15,Sales Qualified Lead (SQL),Inside Sales,High,Lead is qualified or has a score of at least 60
+L0181,0,Existing Customer,Account Management,Medium,Lead has at least one order
+L0182,15,Existing Customer,Account Management,Medium,Lead has at least one order
+L0183,0,Reactivation,Reactivation,Medium,Lead or opportunity was previously lost
+L0184,0,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0185,55,Sales Qualified Lead (SQL),Inside Sales,High,Lead is qualified or has a score of at least 60
+L0186,24,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0187,9,Win-back,Reactivation,Medium,Customer contract has expired
+L0188,0,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0189,4,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0190,33,Sales Qualified Lead (SQL),Inside Sales,High,Lead is qualified or has a score of at least 60
+L0191,39,Sales Qualified Lead (SQL),Inside Sales,High,Lead is qualified or has a score of at least 60
+L0192,29,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0193,0,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0194,0,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0195,11,Sales Qualified Lead (SQL),Inside Sales,High,Lead is qualified or has a score of at least 60
+L0196,0,Win-back,Reactivation,Medium,Customer contract has expired
+L0197,39,Opportunity,Sales,High,Lead has an open sales opportunity
+L0198,0,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0199,0,Reactivation,Reactivation,Medium,Lead or opportunity was previously lost
+L0200,0,Win-back,Reactivation,Medium,Customer contract has expired
+L0201,0,Reactivation,Reactivation,Medium,Lead or opportunity was previously lost
+L0202,0,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0203,2,Win-back,Reactivation,Medium,Customer contract has expired
+L0204,0,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0205,54,Sales Qualified Lead (SQL),Inside Sales,High,Lead is qualified or has a score of at least 60
+L0206,0,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0207,31,Sales Qualified Lead (SQL),Inside Sales,High,Lead is qualified or has a score of at least 60
+L0208,0,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0209,25,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0210,0,Disqualified,Marketing Nurture,Low,Lead is marked as disqualified
+L0211,27,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0212,0,Renewal,Renewals,High,Customer contract ends within 90 days
+L0213,38,Sales Qualified Lead (SQL),Inside Sales,High,Lead is qualified or has a score of at least 60
+L0214,55,Sales Qualified Lead (SQL),Inside Sales,High,Lead is qualified or has a score of at least 60
+L0215,0,Reactivation,Reactivation,Medium,Lead or opportunity was previously lost
+L0216,0,Reactivation,Reactivation,Medium,Lead or opportunity was previously lost
+L0217,27,Opportunity,Sales,High,Lead has an open sales opportunity
+L0218,0,Existing Customer,Account Management,Medium,Lead has at least one order
+L0219,2,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0220,30,Marketing Qualified Lead (MQL),Marketing Nurture,Medium,Lead score is between 30 and 59
+L0221,0,Reactivation,Reactivation,Medium,Lead or opportunity was previously lost
+L0222,31,Opportunity,Sales,High,Lead has an open sales opportunity
+L0223,35,Opportunity,Sales,High,Lead has an open sales opportunity
+L0224,8,Existing Customer,Account Management,Medium,Lead has at least one order
+L0225,0,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0226,32,Opportunity,Sales,High,Lead has an open sales opportunity
+L0227,37,Sales Qualified Lead (SQL),Inside Sales,High,Lead is qualified or has a score of at least 60
+L0228,0,Support Escalation,Service,High,High-severity support ticket is not closed
+L0229,2,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0230,0,Disqualified,Marketing Nurture,Low,Lead is marked as disqualified
+L0231,0,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0232,1,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0233,32,Opportunity,Sales,High,Lead has an open sales opportunity
+L0234,0,Existing Customer,Account Management,Medium,Lead has at least one order
+L0235,0,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0236,0,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0237,0,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0238,0,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L0239,3,Opportunity,Sales,High,Lead has an open sales opportunity
+L0240,0,Customer Onboarding,Onboarding,High,Customer placed an order within the last 30 days
+L8500,0,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L8501,0,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L8502,0,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L8503,0,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L8000,1,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L8001,1,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L8002,1,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L8003,1,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria
+L8004,1,Lead Nurture,Marketing Nurture,Low,Lead does not currently meet higher qualification criteria

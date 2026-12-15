@@ -1,0 +1,16 @@
+lead_id,first_name,last_name,email,phone,company,lead_status,lead_score,lifecycle_stage,priority,routing_reason
+L0106,Priya,Rossi,priya.rossi@cedar-foods-50.example.com,,Cedar Foods 50,converted,10,Customer Onboarding,High,Customer placed an order within the last 30 days
+L0152,Rohan,Silva,rohan.silva@nova-finance-58.example.com,,Nova Finance 58,converted,8,Customer Onboarding,High,Customer placed an order within the last 30 days
+L0015,Kabir,Roy,kabir.roy@zen-foods-44.example.com,12345,Zen Foods 44,converted,2,Customer Onboarding,High,Customer placed an order within the last 30 days
+L0030,Kabir,Smith,kabir.smith@summit-mobility-3.example.com,(449) 555-3063,Summit Mobility 3,converted,2,Customer Onboarding,High,Customer placed an order within the last 30 days
+L0001,Emma,Roy,emma.roy@zen-studio-41.example.com,(885) 555-6147,Zen Studio 41,converted,1,Customer Onboarding,High,Customer placed an order within the last 30 days
+L0119,Omar,Silva,omar.silva@blue-logistics-96.example.com,(835) 555-8259,Blue Logistics 96,converted,1,Customer Onboarding,High,Customer placed an order within the last 30 days
+L0038,Noah,Singh,noah.singh@nova-foods-17.example.com,,Nova Foods 17,converted,0,Customer Onboarding,High,Customer placed an order within the last 30 days
+L0049,Priya,Smith,priya.smith@nova-retail-82.example.com,+91 9846836194,Nova Retail 82,converted,0,Customer Onboarding,High,Customer placed an order within the last 30 days
+L0055,Olivia,Iyer,olivia.iyer@summit-systems-99.example.com,,Summit Systems 99,converted,0,Customer Onboarding,High,Customer placed an order within the last 30 days
+L0056,Olivia,Rossi,olivia.rossi@bright-health-79.example.com,(448) 555-1831,Bright Health 79,converted,0,Customer Onboarding,High,Customer placed an order within the last 30 days
+L0062,Maya,Costa,maya.costa@zen-logistics-31.example.com,12345,Zen Logistics 31,converted,0,Customer Onboarding,High,Customer placed an order within the last 30 days
+L0075,Kabir,Das,kabir.das@apex-health-39.example.com,+91 9825446483,Apex Health 39,converted,0,Customer Onboarding,High,Customer placed an order within the last 30 days
+L0092,Noah,Smith,noah.smith@summit-finance-51.example.com,,Summit Finance 51,converted,0,Customer Onboarding,High,Customer placed an order within the last 30 days
+L0162,Rohan,Walker,rohan.walker@orbit-labs-21.example.com,+91 9840369856,Orbit Labs 21,converted,0,Customer Onboarding,High,Customer placed an order within the last 30 days
+L0240,Isha,Sharma,isha.sharma@blue-studio-76.example.com,+91 9842392076,Blue Studio 76,converted,0,Customer Onboarding,High,Customer placed an order within the last 30 days

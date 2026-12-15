@@ -1,0 +1,16 @@
+activity_id,lead_id,activity_type,activity_date,source_file,reject_reason,order_id,order_date,amount,contract_end_date,ticket_id,opened_date,status,severity
+A00948,L7771,web_visit,2026-10-23,activities.csv,ORPHAN_LEAD_ID,,,,,,,,
+A00949,L7772,web_visit,2026-11-11,activities.csv,ORPHAN_LEAD_ID,,,,,,,,
+A00950,L7773,web_visit,2026-10-30,activities.csv,ORPHAN_LEAD_ID,,,,,,,,
+A00951,L7774,web_visit,2026-10-22,activities.csv,ORPHAN_LEAD_ID,,,,,,,,
+A00952,L7775,web_visit,2026-11-01,activities.csv,ORPHAN_LEAD_ID,,,,,,,,
+A00953,L7776,web_visit,2026-10-23,activities.csv,ORPHAN_LEAD_ID,,,,,,,,
+A00586,L0145,web_visit,2026-11-15,activities.csv,DUPLICATE_RECORD_ID,,,,,,,,
+A00646,L0162,meeting,2026-10-06,activities.csv,DUPLICATE_RECORD_ID,,,,,,,,
+A00816,L0210,call,2026-05-14,activities.csv,DUPLICATE_RECORD_ID,,,,,,,,
+A00791,L0205,demo_request,06-Nov-2026,activities.csv,DUPLICATE_RECORD_ID,,,,,,,,
+A00725,L0185,web_visit,2026-11-15,activities.csv,DUPLICATE_RECORD_ID,,,,,,,,
+A00317,L0081,demo_request,2026-11-15,activities.csv,DUPLICATE_RECORD_ID,,,,,,,,
+,L7771,,,orders.csv,ORPHAN_LEAD_ID,O00067,2026-09-28,9000,2027-09-12,,,,
+,L7772,,,orders.csv,ORPHAN_LEAD_ID,O00068,2026-10-12,"$9,000",2027-09-12,,,,
+,L7773,,,tickets.csv,ORPHAN_LEAD_ID,,,,,T00082,2026-11-12,Open,High
